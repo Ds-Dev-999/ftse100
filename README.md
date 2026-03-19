@@ -1,6 +1,7 @@
 # London Market Stock Prediction
 
-Machine learning pipeline for London market equities using only the workbook in the project root:
+Machine learning pipeline for London market equities using only the workbook in the project root
+or `data/`:
 `Financials and ESG and News Raw data - London Market (2).xlsx`
 
 The system does not use Yahoo Finance, Google data, or synthetic generation. Raw prices, financials, ESG, and news sentiment all come from the workbook.
@@ -30,6 +31,7 @@ ftse100_stock_prediction/
 ## Dataset Rules
 
 - Single source of truth: the Excel workbook in the project root
+- The workbook can live in the project root or in `data/`
 - No Yahoo Finance downloads
 - No Google data sources
 - No synthetic stock, ESG, or sentiment generation

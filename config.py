@@ -20,10 +20,12 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 # Dataset Configuration
 # ============================================================
 DATASET_NAME = "London Market Financials, ESG, and News Dataset"
-WORKBOOK_FILE = os.path.join(
-    PROJECT_ROOT,
-    "Financials and ESG and News Raw data - London Market (2).xlsx",
-)
+WORKBOOK_FILENAME = "Financials and ESG and News Raw data - London Market (2).xlsx"
+WORKBOOK_CANDIDATES = [
+    os.path.join(PROJECT_ROOT, WORKBOOK_FILENAME),
+    os.path.join(DATA_DIR, WORKBOOK_FILENAME),
+]
+WORKBOOK_FILE = next((path for path in WORKBOOK_CANDIDATES if os.path.exists(path)), WORKBOOK_CANDIDATES[0])
 WORKSHEET_NAME = "Financials & ESG & News Data"
 
 ENTITY_COLUMN = "Company"
